@@ -1471,7 +1471,7 @@ footer::before {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .js .hero h1,
+  .js .hero h1, 
   .js .hero-sub,
   .js .hero-ctas {
     animation: none;
