@@ -1241,9 +1241,6 @@ footer::before {
   .footer-inner {
     width: 92%;
   }
-  .skill {
-    width: calc(50% - 24px);
-  }
   .floaties {
     display: none;
   }
